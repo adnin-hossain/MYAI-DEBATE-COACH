@@ -10,3 +10,4 @@ export function startListening(onText: (t: string) => void, onEnd: (seconds: num
   rec.onend = () => onEnd((Date.now() - started) / 1000);
   rec.start();
   return () => rec.stop();
+}
