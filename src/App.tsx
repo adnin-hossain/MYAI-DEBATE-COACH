@@ -59,3 +59,4 @@ export default function App() {
         <p key={i} className={t.role === 'user' ? 'turn' : 'turn ai'}>{t.content}</p>
       ))}
       <textarea aria-label="Your argument" rows={4} value={text} onChange={(e) => setText(e.target.value)} />
+      <button onClick={toggleMic}>{listening ? 'Stop recording' : 'Speak'}</button>{' '}
