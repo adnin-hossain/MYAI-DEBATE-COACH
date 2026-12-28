@@ -23,3 +23,4 @@ export default function App() {
       if (mode === 'report') setReport(JSON.parse(reply));
       else {
         setTurns([...next, { role: 'assistant', content: reply }]);
+        setText('');
