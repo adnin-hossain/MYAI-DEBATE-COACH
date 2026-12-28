@@ -15,3 +15,4 @@ export default function App() {
   const stop = useRef<(() => void) | null>(null);
   const [listening, setListening] = useState(false);
 
+  async function send(mode: 'reply' | 'report') {
