@@ -35,3 +35,4 @@ export default function App() {
     if (listening) return stop.current?.();
     stop.current = startListening(setText, (seconds) => {
       setListening(false);
+      setText((t) => {
