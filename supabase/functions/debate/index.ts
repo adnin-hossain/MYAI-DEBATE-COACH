@@ -18,3 +18,4 @@ Deno.serve(async (req) => {
         messages: [{ role: 'system', content: system }, ...turns],
         ...(mode === 'report' && { response_format: { type: 'json_object' } }),
       }),
+    });
