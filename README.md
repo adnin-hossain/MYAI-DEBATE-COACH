@@ -14,3 +14,4 @@ Login, saving sessions, progress charts, facial-expression analysis.
 - Choose a topic, side and difficulty level
 - Debate an AI opponent that challenges weak claims
 - Type your argument or speak it
+- See word count, speaking speed and filler words
