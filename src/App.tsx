@@ -61,3 +61,4 @@ export default function App() {
       <textarea aria-label="Your argument" rows={4} value={text} onChange={(e) => setText(e.target.value)} />
       <button onClick={toggleMic}>{listening ? 'Stop recording' : 'Speak'}</button>{' '}
       <button disabled={busy || !text.trim()} onClick={() => send('reply')}>Send argument</button>{' '}
+      <button disabled={busy || !turns.length} onClick={() => send('report')}>Get report</button>
