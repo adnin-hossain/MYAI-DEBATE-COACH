@@ -17,3 +17,4 @@ Login, saving sessions, progress charts, facial-expression analysis.
 - See word count, speaking speed and filler words
 - Get scores for logic, relevance, evidence, persuasiveness and rebuttal
 
+## Tech stack
