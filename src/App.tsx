@@ -34,3 +34,4 @@ export default function App() {
   function toggleMic() {
     if (listening) return stop.current?.();
     stop.current = startListening(setText, (seconds) => {
+      setListening(false);
