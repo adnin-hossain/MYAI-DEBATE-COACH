@@ -4,3 +4,4 @@ export function speechMetrics(text: string, seconds: number) {
   const words = text.trim().split(/\s+/).filter(Boolean).length;
   return {
     words,
+    fillers: (text.match(FILLERS) ?? []).length,
