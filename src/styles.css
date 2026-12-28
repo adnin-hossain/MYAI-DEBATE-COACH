@@ -6,3 +6,4 @@ input,select,textarea,button{font:inherit;color:inherit;background:var(--card);b
 input,textarea{width:100%;box-sizing:border-box}
 button{cursor:pointer}
 .turn{background:var(--card);padding:.75rem 1rem;margin:.75rem 0;border-left:5px solid var(--you)}
+.turn.ai{border-color:var(--ai);margin-left:2rem}
