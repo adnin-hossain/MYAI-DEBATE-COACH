@@ -48,3 +48,4 @@ export default function App() {
   return (
     <main>
       <h1>AI Debate Coach</h1>
+      <input aria-label="Topic" value={topic} onChange={(e) => setTopic(e.target.value)} />
