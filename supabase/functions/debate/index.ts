@@ -15,3 +15,4 @@ Deno.serve(async (req) => {
       headers: { Authorization: `Bearer ${Deno.env.get('OPENAI_API_KEY')}`, 'Content-Type': 'application/json' },
       body: JSON.stringify({
         model: Deno.env.get('OPENAI_MODEL') ?? 'gpt-4o-mini',
+        messages: [{ role: 'system', content: system }, ...turns],
