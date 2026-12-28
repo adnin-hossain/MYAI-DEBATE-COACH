@@ -1,3 +1,4 @@
 :root{color-scheme:light dark;--bg:#eef1f6;--ink:#17213a;--card:#fff;--you:#1f5fbf;--ai:#8a2d52}
 @media(prefers-color-scheme:dark){:root{--bg:#121826;--ink:#e8ecf5;--card:#1c2438;--you:#7fb0ff;--ai:#f08db0}}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,sans-serif}
+main{max-width:44rem;margin:auto;padding:1.5rem}
