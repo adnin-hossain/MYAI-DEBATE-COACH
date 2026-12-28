@@ -1,1 +1,3 @@
 export function startListening(onText: (t: string) => void, onEnd: (seconds: number) => void) {
+  const w = window as any;
+  const Recognition = w.SpeechRecognition || w.webkitSpeechRecognition;
