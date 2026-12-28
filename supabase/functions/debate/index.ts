@@ -25,3 +25,4 @@ Deno.serve(async (req) => {
   } catch (e) {
     return Response.json({ error: String(e) }, { status: 500, headers: cors });
   }
+});
