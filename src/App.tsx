@@ -16,3 +16,4 @@ export default function App() {
   const [listening, setListening] = useState(false);
 
   async function send(mode: 'reply' | 'report') {
+    const next: Turn[] = mode === 'reply' ? [...turns, { role: 'user', content: text }] : turns;
