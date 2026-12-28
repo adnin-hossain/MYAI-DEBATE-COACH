@@ -19,3 +19,4 @@ Login, saving sessions, progress charts, facial-expression analysis.
 
 ## Tech stack
 - React, TypeScript and Vite
+- Supabase Edge Functions and PostgreSQL
