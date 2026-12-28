@@ -9,3 +9,4 @@ export function startListening(onText: (t: string) => void, onEnd: (seconds: num
   rec.onresult = (e: any) => onText(Array.from(e.results, (r: any) => r[0].transcript).join(' '));
   rec.onend = () => onEnd((Date.now() - started) / 1000);
   rec.start();
+  return () => rec.stop();
