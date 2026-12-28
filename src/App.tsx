@@ -45,3 +45,4 @@ export default function App() {
     else setNote('Voice input is not supported in this browser. Try Chrome.');
   }
 
+  return (
