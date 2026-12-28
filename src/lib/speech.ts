@@ -3,3 +3,4 @@ export function startListening(onText: (t: string) => void, onEnd: (seconds: num
   const Recognition = w.SpeechRecognition || w.webkitSpeechRecognition;
   if (!Recognition) return null;
   const rec = new Recognition();
+  rec.continuous = true;
