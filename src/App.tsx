@@ -27,3 +27,4 @@ export default function App() {
       }
     } catch {
       setNote('Could not reach the coach. Check your Supabase setup and try again.');
+    }
