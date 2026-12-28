@@ -8,3 +8,4 @@ export default function App() {
   const [side, setSide] = useState('for');
   const [level, setLevel] = useState('beginner');
   const [turns, setTurns] = useState<Turn[]>([]);
+  const [text, setText] = useState('');
