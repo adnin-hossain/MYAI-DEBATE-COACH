@@ -18,3 +18,4 @@ Login, saving sessions, progress charts, facial-expression analysis.
 - Get scores for logic, relevance, evidence, persuasiveness and rebuttal
 
 ## Tech stack
+- React, TypeScript and Vite
