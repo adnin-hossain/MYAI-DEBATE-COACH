@@ -36,3 +36,4 @@ export default function App() {
     stop.current = startListening(setText, (seconds) => {
       setListening(false);
       setText((t) => {
+        const m = speechMetrics(t, seconds);
