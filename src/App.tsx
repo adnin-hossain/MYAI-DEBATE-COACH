@@ -55,3 +55,4 @@ export default function App() {
       <select aria-label="Difficulty" value={level} onChange={(e) => setLevel(e.target.value)}>
         <option>beginner</option><option>intermediate</option><option>advanced</option>
       </select>
+      {turns.map((t, i) => (
