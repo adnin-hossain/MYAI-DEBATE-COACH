@@ -25,3 +25,4 @@ export default function App() {
         setTurns([...next, { role: 'assistant', content: reply }]);
         setText('');
       }
+    } catch {
