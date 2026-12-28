@@ -21,3 +21,4 @@ Login, saving sessions, progress charts, facial-expression analysis.
 - React, TypeScript and Vite
 - Supabase Edge Functions and PostgreSQL
 - OpenAI API
+- Web Speech API
