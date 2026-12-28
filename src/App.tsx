@@ -53,3 +53,4 @@ export default function App() {
         <option>for</option><option>against</option>
       </select>{' '}
       <select aria-label="Difficulty" value={level} onChange={(e) => setLevel(e.target.value)}>
+        <option>beginner</option><option>intermediate</option><option>advanced</option>
