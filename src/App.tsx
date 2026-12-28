@@ -38,3 +38,4 @@ export default function App() {
       setText((t) => {
         const m = speechMetrics(t, seconds);
         setNote(`${m.words} words, ${m.wpm} per minute, ${m.fillers} filler words`);
+        return t;
