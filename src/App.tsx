@@ -52,3 +52,4 @@ export default function App() {
       <select aria-label="Side" value={side} onChange={(e) => setSide(e.target.value)}>
         <option>for</option><option>against</option>
       </select>{' '}
+      <select aria-label="Difficulty" value={level} onChange={(e) => setLevel(e.target.value)}>
