@@ -19,3 +19,4 @@ export default function App() {
     const next: Turn[] = mode === 'reply' ? [...turns, { role: 'user', content: text }] : turns;
     setBusy(true);
     try {
+      const reply = await askCoach({ mode, topic, side, level, turns: next });
