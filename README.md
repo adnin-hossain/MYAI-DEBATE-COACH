@@ -11,3 +11,4 @@ CSE 327 project: practise debates against an AI and get scored feedback.
 Login, saving sessions, progress charts, facial-expression analysis.
 
 ## Features
+- Choose a topic, side and difficulty level
