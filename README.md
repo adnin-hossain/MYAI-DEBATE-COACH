@@ -15,3 +15,4 @@ Login, saving sessions, progress charts, facial-expression analysis.
 - Debate an AI opponent that challenges weak claims
 - Type your argument or speak it
 - See word count, speaking speed and filler words
+- Get scores for logic, relevance, evidence, persuasiveness and rebuttal
