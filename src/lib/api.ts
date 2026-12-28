@@ -4,3 +4,4 @@ const supabase = createClient(import.meta.env.VITE_SUPABASE_URL, import.meta.env
 
 export type Turn = { role: 'user' | 'assistant'; content: string };
 
+export async function askCoach(body: { mode: 'reply' | 'report'; topic: string; side: string; level: string; turns: Turn[] }) {
