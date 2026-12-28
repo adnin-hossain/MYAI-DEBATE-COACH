@@ -6,3 +6,4 @@ import { startListening } from './lib/speech';
 export default function App() {
   const [topic, setTopic] = useState('School uniforms should be mandatory');
   const [side, setSide] = useState('for');
+  const [level, setLevel] = useState('beginner');
