@@ -3,3 +3,4 @@ CSE 327 project: practise debates against an AI and get scored feedback.
 
 ## Run
 1. `npm install`
+2. Copy `.env.example` to `.env` and add your Supabase URL and anon key.
