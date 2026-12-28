@@ -40,3 +40,4 @@ export default function App() {
         setNote(`${m.words} words, ${m.wpm} per minute, ${m.fillers} filler words`);
         return t;
       });
+    });
