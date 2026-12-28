@@ -4,3 +4,4 @@ export function startListening(onText: (t: string) => void, onEnd: (seconds: num
   if (!Recognition) return null;
   const rec = new Recognition();
   rec.continuous = true;
+  rec.lang = 'en-US';
