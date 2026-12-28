@@ -7,3 +7,4 @@ CSE 327 project: practise debates against an AI and get scored feedback.
 3. `supabase secrets set OPENAI_API_KEY=...` then `supabase functions deploy debate`
 4. `npm run dev`
 
+## Still to do
