@@ -58,3 +58,4 @@ export default function App() {
       {turns.map((t, i) => (
         <p key={i} className={t.role === 'user' ? 'turn' : 'turn ai'}>{t.content}</p>
       ))}
+      <textarea aria-label="Your argument" rows={4} value={text} onChange={(e) => setText(e.target.value)} />
