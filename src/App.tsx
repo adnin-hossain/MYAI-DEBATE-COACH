@@ -51,3 +51,4 @@ export default function App() {
       <input aria-label="Topic" value={topic} onChange={(e) => setTopic(e.target.value)} />
       <select aria-label="Side" value={side} onChange={(e) => setSide(e.target.value)}>
         <option>for</option><option>against</option>
+      </select>{' '}
