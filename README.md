@@ -8,3 +8,4 @@ CSE 327 project: practise debates against an AI and get scored feedback.
 4. `npm run dev`
 
 ## Still to do
+Login, saving sessions, progress charts, facial-expression analysis.
