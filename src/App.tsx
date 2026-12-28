@@ -47,3 +47,4 @@ export default function App() {
 
   return (
     <main>
+      <h1>AI Debate Coach</h1>
