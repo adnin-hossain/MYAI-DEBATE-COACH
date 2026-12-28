@@ -13,3 +13,5 @@ export default function App() {
   const [report, setReport] = useState<Record<string, string | number>>();
   const [busy, setBusy] = useState(false);
   const stop = useRef<(() => void) | null>(null);
+  const [listening, setListening] = useState(false);
+
