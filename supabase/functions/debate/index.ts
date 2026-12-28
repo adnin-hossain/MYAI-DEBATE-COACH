@@ -23,3 +23,4 @@ Deno.serve(async (req) => {
     const data = await res.json();
     return Response.json({ reply: data.choices[0].message.content }, { headers: cors });
   } catch (e) {
+    return Response.json({ error: String(e) }, { status: 500, headers: cors });
