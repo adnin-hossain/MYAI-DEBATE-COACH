@@ -62,3 +62,4 @@ export default function App() {
       <button onClick={toggleMic}>{listening ? 'Stop recording' : 'Speak'}</button>{' '}
       <button disabled={busy || !text.trim()} onClick={() => send('reply')}>Send argument</button>{' '}
       <button disabled={busy || !turns.length} onClick={() => send('report')}>Get report</button>
+      <p role="status">{busy ? 'Thinking…' : note}</p>
