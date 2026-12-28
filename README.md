@@ -12,3 +12,4 @@ Login, saving sessions, progress charts, facial-expression analysis.
 
 ## Features
 - Choose a topic, side and difficulty level
+- Debate an AI opponent that challenges weak claims
