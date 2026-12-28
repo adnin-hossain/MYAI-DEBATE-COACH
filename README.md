@@ -24,3 +24,4 @@ Login, saving sessions, progress charts, facial-expression analysis.
 - Web Speech API
 
 ## Project structure
+- `src/App.tsx`: debate screen
