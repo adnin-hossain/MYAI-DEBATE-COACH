@@ -57,3 +57,4 @@ export default function App() {
       </select>
       {turns.map((t, i) => (
         <p key={i} className={t.role === 'user' ? 'turn' : 'turn ai'}>{t.content}</p>
+      ))}
