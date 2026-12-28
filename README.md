@@ -16,3 +16,4 @@ Login, saving sessions, progress charts, facial-expression analysis.
 - Type your argument or speak it
 - See word count, speaking speed and filler words
 - Get scores for logic, relevance, evidence, persuasiveness and rebuttal
+
