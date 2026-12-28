@@ -19,3 +19,4 @@ Deno.serve(async (req) => {
         ...(mode === 'report' && { response_format: { type: 'json_object' } }),
       }),
     });
+    if (!res.ok) throw new Error(`OpenAI error ${res.status}`);
