@@ -20,3 +20,4 @@ export default function App() {
     setBusy(true);
     try {
       const reply = await askCoach({ mode, topic, side, level, turns: next });
+      if (mode === 'report') setReport(JSON.parse(reply));
