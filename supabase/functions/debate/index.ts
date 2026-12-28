@@ -16,3 +16,4 @@ Deno.serve(async (req) => {
       body: JSON.stringify({
         model: Deno.env.get('OPENAI_MODEL') ?? 'gpt-4o-mini',
         messages: [{ role: 'system', content: system }, ...turns],
+        ...(mode === 'report' && { response_format: { type: 'json_object' } }),
