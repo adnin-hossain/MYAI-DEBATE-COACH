@@ -4,3 +4,4 @@ create table sessions (
   topic text not null,
   report jsonb not null,
   created_at timestamptz default now()
+);
