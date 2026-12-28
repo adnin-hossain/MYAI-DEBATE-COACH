@@ -23,3 +23,4 @@ Login, saving sessions, progress charts, facial-expression analysis.
 - OpenAI API
 - Web Speech API
 
+## Project structure
