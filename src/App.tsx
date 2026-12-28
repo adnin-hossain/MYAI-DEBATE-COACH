@@ -42,3 +42,4 @@ export default function App() {
       });
     });
     if (stop.current) setListening(true);
+    else setNote('Voice input is not supported in this browser. Try Chrome.');
