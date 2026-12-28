@@ -12,3 +12,4 @@ Deno.serve(async (req) => {
       : `You are a ${level} debate opponent. Topic: "${topic}". The user argues ${side}; argue the other side. Challenge weak claims and end with one question. Under 120 words.`;
     const res = await fetch('https://api.openai.com/v1/chat/completions', {
       method: 'POST',
+      headers: { Authorization: `Bearer ${Deno.env.get('OPENAI_API_KEY')}`, 'Content-Type': 'application/json' },
