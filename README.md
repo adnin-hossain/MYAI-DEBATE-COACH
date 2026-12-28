@@ -25,3 +25,4 @@ Login, saving sessions, progress charts, facial-expression analysis.
 
 ## Project structure
 - `src/App.tsx`: debate screen
+- `src/lib`: API, speech and metrics helpers
