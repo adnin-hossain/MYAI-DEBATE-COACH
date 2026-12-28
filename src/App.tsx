@@ -65,3 +65,4 @@ export default function App() {
       <p role="status">{busy ? 'Thinking…' : note}</p>
       {report && (
         <section>
+          <h2>Your report</h2>
