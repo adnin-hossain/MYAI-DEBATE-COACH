@@ -5,3 +5,4 @@ export function startListening(onText: (t: string) => void, onEnd: (seconds: num
   const rec = new Recognition();
   rec.continuous = true;
   rec.lang = 'en-US';
+  const started = Date.now();
