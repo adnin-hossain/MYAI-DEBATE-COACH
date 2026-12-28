@@ -5,3 +5,4 @@ create table sessions (
   report jsonb not null,
   created_at timestamptz default now()
 );
+alter table sessions enable row level security;
