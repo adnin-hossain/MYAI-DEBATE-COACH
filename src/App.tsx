@@ -41,3 +41,4 @@ export default function App() {
         return t;
       });
     });
+    if (stop.current) setListening(true);
