@@ -27,3 +27,4 @@ Login, saving sessions, progress charts, facial-expression analysis.
 - `src/App.tsx`: debate screen
 - `src/lib`: API, speech and metrics helpers
 - `supabase/functions/debate`: AI opponent and evaluation
+- `supabase/migrations`: database schema
