@@ -6,3 +6,4 @@ export function speechMetrics(text: string, seconds: number) {
     words,
     fillers: (text.match(FILLERS) ?? []).length,
     wpm: seconds > 0 ? Math.round((words / seconds) * 60) : 0,
+  };
