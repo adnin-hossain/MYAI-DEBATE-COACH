@@ -66,3 +66,4 @@ export default function App() {
       {report && (
         <section>
           <h2>Your report</h2>
+          {Object.entries(report).map(([k, v]) => <p key={k}><b>{k}</b>: {v}</p>)}
