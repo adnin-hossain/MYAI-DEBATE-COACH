@@ -20,3 +20,4 @@ Deno.serve(async (req) => {
       }),
     });
     if (!res.ok) throw new Error(`OpenAI error ${res.status}`);
+    const data = await res.json();
