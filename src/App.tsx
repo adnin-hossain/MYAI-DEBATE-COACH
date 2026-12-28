@@ -17,3 +17,4 @@ export default function App() {
 
   async function send(mode: 'reply' | 'report') {
     const next: Turn[] = mode === 'reply' ? [...turns, { role: 'user', content: text }] : turns;
+    setBusy(true);
