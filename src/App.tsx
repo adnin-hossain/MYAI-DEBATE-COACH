@@ -10,3 +10,4 @@ export default function App() {
   const [turns, setTurns] = useState<Turn[]>([]);
   const [text, setText] = useState('');
   const [note, setNote] = useState('');
+  const [report, setReport] = useState<Record<string, string | number>>();
