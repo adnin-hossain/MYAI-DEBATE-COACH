@@ -3,3 +3,4 @@ import { askCoach, Turn } from './lib/api';
 import { speechMetrics } from './lib/metrics';
 import { startListening } from './lib/speech';
 
+export default function App() {
