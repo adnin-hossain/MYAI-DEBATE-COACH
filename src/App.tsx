@@ -64,3 +64,4 @@ export default function App() {
       <button disabled={busy || !turns.length} onClick={() => send('report')}>Get report</button>
       <p role="status">{busy ? 'Thinking…' : note}</p>
       {report && (
+        <section>
