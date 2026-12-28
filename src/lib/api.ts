@@ -8,3 +8,4 @@ export async function askCoach(body: { mode: 'reply' | 'report'; topic: string; 
   const { data, error } = await supabase.functions.invoke('debate', { body });
   if (error) throw error;
   return data.reply as string;
+}
