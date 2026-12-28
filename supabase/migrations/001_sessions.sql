@@ -6,3 +6,4 @@ create table sessions (
   created_at timestamptz default now()
 );
 alter table sessions enable row level security;
+create policy "own sessions" on sessions for all using (auth.uid() = user_id) with check (auth.uid() = user_id);
