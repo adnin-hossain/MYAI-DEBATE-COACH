@@ -8,7 +8,7 @@ Deno.serve(async (req) => {
   try {
     const { mode, topic, side, level, turns } = await req.json();
     const system = mode === 'report'
-      ? `Judge the user's debate on "${topic}" (their side: ${side}). Reply as JSON: {"logic":0-10,"relevance":0-10,"evidence":0-10,"persuasiveness":0-10,"rebuttal":0-10,"strengths":"","weaknesses":"","advice":""}`
+      ? `Judge the user's debate on "${topic}" (their side: ${side}). Reply as JSON: {"logic":0-10,"relevance":0-10,"evidence":0-10,"persuasiveness":0-10,"clarity":0-10,"rebuttal":0-10,"strengths":"","weaknesses":"","advice":""}`
       : `You are a ${level} debate opponent. Topic: "${topic}". The user argues ${side}; argue the other side. Challenge weak claims and end with one question. Under 120 words.`;
     const res = await fetch('https://api.openai.com/v1/chat/completions', {
       method: 'POST',

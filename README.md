@@ -8,7 +8,7 @@ CSE 327 project: practise debates against an AI and get scored feedback.
 4. `npm run dev`
 
 ## Still to do
-Login, saving sessions, progress charts, facial-expression analysis.
+Testing and deployment. Run `supabase/migrations/001_sessions.sql` in the Supabase SQL editor before saving reports.
 
 ## Features
 - Choose a topic, side and difficulty level

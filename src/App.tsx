@@ -1,5 +1,7 @@
 import { useRef, useState } from 'react';
-import { askCoach, Turn } from './lib/api';
+import { askCoach, saveSession, supabase, Report, Turn } from './lib/api';
+import Camera from './Camera';
+import Progress from './Progress';
 import { speechMetrics } from './lib/metrics';
 import { startListening } from './lib/speech';
 
@@ -10,7 +12,10 @@ export default function App() {
   const [turns, setTurns] = useState<Turn[]>([]);
   const [text, setText] = useState('');
   const [note, setNote] = useState('');
-  const [report, setReport] = useState<Record<string, string | number>>();
+  const [report, setReport] = useState<Report>();
+  const [version, setVersion] = useState(0);
+  const face = useRef({ frames: 0, face: 0, smile: 0 }).current;
+  const replyAt = useRef(0);
   const [busy, setBusy] = useState(false);
   const stop = useRef<(() => void) | null>(null);
   const [listening, setListening] = useState(false);
@@ -20,10 +25,22 @@ export default function App() {
     setBusy(true);
     try {
       const reply = await askCoach({ mode, topic, side, level, turns: next });
-      if (mode === 'report') setReport(JSON.parse(reply));
+      if (mode === 'report') {
+        const result: Report = JSON.parse(reply);
+        if (face.frames) {
+          result['face visible %'] = Math.round((face.face / face.frames) * 100);
+          result['smiling %'] = Math.round((face.smile / face.frames) * 100);
+        }
+        setReport(result);
+        await saveSession(topic, result).then(
+          () => { setVersion((v) => v + 1); setNote('Report saved.'); },
+          () => setNote('Report shown, but it could not be saved.'),
+        );
+      }
       else {
         setTurns([...next, { role: 'assistant', content: reply }]);
         setText('');
+        replyAt.current = Date.now();
       }
     } catch {
       setNote('Could not reach the coach. Check your Supabase setup and try again.');
@@ -37,7 +54,7 @@ export default function App() {
       setListening(false);
       setText((t) => {
         const m = speechMetrics(t, seconds);
-        setNote(`${m.words} words, ${m.wpm} per minute, ${m.fillers} filler words`);
+        setNote(`${m.words} words, ${m.wpm} per minute, ${m.fillers} filler words, ${Math.round(seconds)}s spoken, ${replyAt.current ? Math.max(0, Math.round((Date.now() - replyAt.current) / 1000 - seconds)) : 0}s to respond`);
         return t;
       });
     });
@@ -48,6 +65,8 @@ export default function App() {
   return (
     <main>
       <h1>AI Debate Coach</h1>
+      <button onClick={() => supabase.auth.signOut()}>Log out</button>
+      <Camera stats={face} />
       <input aria-label="Topic" value={topic} onChange={(e) => setTopic(e.target.value)} />
       <select aria-label="Side" value={side} onChange={(e) => setSide(e.target.value)}>
         <option>for</option><option>against</option>
@@ -69,6 +88,7 @@ export default function App() {
           {Object.entries(report).map(([k, v]) => <p key={k}><b>{k}</b>: {v}</p>)}
         </section>
       )}
+      <Progress version={version} />
     </main>
   );
 }
