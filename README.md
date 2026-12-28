@@ -22,3 +22,4 @@ Login, saving sessions, progress charts, facial-expression analysis.
 - Supabase Edge Functions and PostgreSQL
 - OpenAI API
 - Web Speech API
+
